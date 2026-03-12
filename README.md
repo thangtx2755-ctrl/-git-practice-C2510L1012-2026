@@ -6,3 +6,4 @@
 - Class: C2510L
 ## Objectives
 Practice basic and advanced Git commands.
+ - Understand branching strategy
